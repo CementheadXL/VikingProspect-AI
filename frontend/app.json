@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "VikingProspect AI",
+    "slug": "vikingprospect-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "vikingprospect",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1F3A"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
